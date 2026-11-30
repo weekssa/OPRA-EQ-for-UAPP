@@ -2,7 +2,7 @@
   "candidate_count": 50,
   "candidates": [
     {
-      "candidate_id": "github-f9304f50707e617a775821c6",
+      "candidate_id": "github-4bc0f49f2fb34cf294423b25",
       "content_sha": "45fafd8ad1400ce77960adff4f373d6642954224",
       "creator": null,
       "creator_is_explicit": false,
@@ -25,62 +25,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/7Hz Salnotes Zero ParametricEQ.txt:45fafd8ad1400ce77960adff4f373d6642954224",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/7Hz Salnotes Zero ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/7Hz Salnotes Zero ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-8a34e6c6f6ea2fd6dea62ce6",
-      "content_sha": "9d77462c93d9456d002515c5c41bf5662282b3f8",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/AKG K240 Studio ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/AKG K240 Studio ParametricEQ.txt:9d77462c93d9456d002515c5c41bf5662282b3f8",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/AKG K240 Studio ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-41df30d51bf0225fd6330590",
-      "content_sha": "7a452e2c856a7704d9ac8688d5036e76012be213",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/AKG K371 ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/AKG K371 ParametricEQ.txt:7a452e2c856a7704d9ac8688d5036e76012be213",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/AKG K371 ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-3798bdf347ce6077abf45c15",
+      "candidate_id": "github-13fa4e79d07fd3875ee44271",
       "content_sha": "e072ad7d1e25b8f1aec8f31992c25bbf549e1f71",
       "creator": null,
       "creator_is_explicit": false,
@@ -103,10 +51,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/AKG K702 ParametricEQ.txt:e072ad7d1e25b8f1aec8f31992c25bbf549e1f71",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/AKG K702 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/AKG K702 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-4fb0cabfaaa01bbdf373c4cf",
+      "candidate_id": "github-b414fe331e7efd0db5dfbf1e",
       "content_sha": "be9ecef334ad79da6532943f427638e2b3a4f8c7",
       "creator": null,
       "creator_is_explicit": false,
@@ -129,10 +77,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Apple AirPods Max ParametricEQ.txt:be9ecef334ad79da6532943f427638e2b3a4f8c7",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Apple AirPods Max ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Apple AirPods Max ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-8253b511a81c38f778e75a44",
+      "candidate_id": "github-3070551870876b5ca9319092",
       "content_sha": "b324752dcf738eba1e317a1b21ca8be065a43ac9",
       "creator": null,
       "creator_is_explicit": false,
@@ -155,10 +103,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Apple AirPods Pro ParametricEQ.txt:b324752dcf738eba1e317a1b21ca8be065a43ac9",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Apple AirPods Pro ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Apple AirPods Pro ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-0f8d27127da5b39e2184c50e",
+      "candidate_id": "github-aa7cbfebe43ac93485581647",
       "content_sha": "9b9137b34391b04ecfa4552e8a4da3c1c805b539",
       "creator": null,
       "creator_is_explicit": false,
@@ -181,10 +129,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Apple EarPods ParametricEQ.txt:9b9137b34391b04ecfa4552e8a4da3c1c805b539",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Apple EarPods ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Apple EarPods ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-251724827ab2ae842cf60f8e",
+      "candidate_id": "github-feab065a7fca8bc2c7dd1fd0",
       "content_sha": "24007745f59b214b261c96842a36944d27ed3905",
       "creator": null,
       "creator_is_explicit": false,
@@ -207,10 +155,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Audio-Technica ATH-M50x ParametricEQ.txt:24007745f59b214b261c96842a36944d27ed3905",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Audio-Technica ATH-M50x ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Audio-Technica ATH-M50x ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-7d963205a6bac6d11848b8d8",
+      "candidate_id": "github-7f8382d0de698ea3c9c26c1b",
       "content_sha": "924672339b3993d82231757def01daf0185a30c0",
       "creator": null,
       "creator_is_explicit": false,
@@ -233,10 +181,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Bose QuietComfort 45 ParametricEQ.txt:924672339b3993d82231757def01daf0185a30c0",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Bose QuietComfort 45 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Bose QuietComfort 45 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-c46d89eb8a781c3c95afd0af",
+      "candidate_id": "github-b609392a8bb61600da6d2482",
       "content_sha": "0d0c66b5783e6c563f90f4d0cc1fc9747a544927",
       "creator": null,
       "creator_is_explicit": false,
@@ -259,36 +207,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Etymotic ER2XR ParametricEQ.txt:0d0c66b5783e6c563f90f4d0cc1fc9747a544927",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Etymotic ER2XR ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Etymotic ER2XR ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-76fb17967b394786c26cad9b",
-      "content_sha": "9649ea96cc82fe74d61cbb819549f09adb00301b",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Etymotic ER4XR ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Etymotic ER4XR ParametricEQ.txt:9649ea96cc82fe74d61cbb819549f09adb00301b",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Etymotic ER4XR ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-ecf53a3b10a8338c4e07b1e9",
+      "candidate_id": "github-651a28af5b1c2a26e60d6f75",
       "content_sha": "b7aca938774ecf4cc637110b806b45cf3b9fc174",
       "creator": null,
       "creator_is_explicit": false,
@@ -311,10 +233,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Focal Clear ParametricEQ.txt:b7aca938774ecf4cc637110b806b45cf3b9fc174",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Focal Clear ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Focal Clear ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-a07e672b874caa6f5a97efc1",
+      "candidate_id": "github-9ddf6d4fc0af440291129f4e",
       "content_sha": "de6afb42f76127937bf155454c6a790a08c803ae",
       "creator": null,
       "creator_is_explicit": false,
@@ -337,10 +259,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/HIFIMAN Edition XS ParametricEQ.txt:de6afb42f76127937bf155454c6a790a08c803ae",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/HIFIMAN Edition XS ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/HIFIMAN Edition XS ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-cb494162daeacaf558bfd65a",
+      "candidate_id": "github-f4075fc75dca11fe607f5a92",
       "content_sha": "0e055ca5699b8488e8a8ad1c3d79d5eaf428032a",
       "creator": null,
       "creator_is_explicit": false,
@@ -363,10 +285,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/HIFIMAN Sundara ParametricEQ.txt:0e055ca5699b8488e8a8ad1c3d79d5eaf428032a",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/HIFIMAN Sundara ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/HIFIMAN Sundara ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-2a77cdf8f9d90830c31b9943",
+      "candidate_id": "github-08c57e4fcc6f8c3a6de2f7da",
       "content_sha": "8a061a2214a96164f163f73b00513939a69fdc8b",
       "creator": null,
       "creator_is_explicit": false,
@@ -389,36 +311,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/KZ ZSN Pro X ParametricEQ.txt:8a061a2214a96164f163f73b00513939a69fdc8b",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/KZ ZSN Pro X ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/KZ ZSN Pro X ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-8101eaa3d3b05dfa2537e47d",
-      "content_sha": "484ad4162d5b80e2d55bc06d710de3c76020aeaf",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Koss Porta Pro ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Koss Porta Pro ParametricEQ.txt:484ad4162d5b80e2d55bc06d710de3c76020aeaf",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Koss Porta Pro ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-7d4d7b7c01dab4226f5d3f8f",
+      "candidate_id": "github-68b6b32ca23552ae05aa9595",
       "content_sha": "41d354d69adcf8c8bb2077ffdb39fffb87d362bb",
       "creator": null,
       "creator_is_explicit": false,
@@ -441,10 +337,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Moondrop Aria ParametricEQ.txt:41d354d69adcf8c8bb2077ffdb39fffb87d362bb",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Moondrop Aria ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Moondrop Aria ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-5df927807a91ad8bbda65d25",
+      "candidate_id": "github-56e93b723b4fc3e5b50f58fb",
       "content_sha": "9decb512090b47c00d434ae5f67ee21bc109b211",
       "creator": null,
       "creator_is_explicit": false,
@@ -467,10 +363,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Moondrop Blessing 2 ParametricEQ.txt:9decb512090b47c00d434ae5f67ee21bc109b211",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Moondrop Blessing 2 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Moondrop Blessing 2 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-db8a7adf4dcdcd8e44f539df",
+      "candidate_id": "github-156d5140ceb733e8d917b591",
       "content_sha": "335560f33ae8fea53b6a684f20c47428d636b594",
       "creator": null,
       "creator_is_explicit": false,
@@ -493,62 +389,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Moondrop Chu 2 ParametricEQ.txt:335560f33ae8fea53b6a684f20c47428d636b594",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Moondrop Chu 2 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Moondrop Chu 2 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-0d2312b182e71aa81ba7dc79",
-      "content_sha": "65502b049658fea017d8f534df9efe81d8fe8123",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Moondrop Chu ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Moondrop Chu ParametricEQ.txt:65502b049658fea017d8f534df9efe81d8fe8123",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Moondrop Chu ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-80556c635997a7b59bcffa2e",
-      "content_sha": "9647d33b9e3b84fc70b27d4c549ca3658aa5ecfc",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Moondrop Starfield ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Moondrop Starfield ParametricEQ.txt:9647d33b9e3b84fc70b27d4c549ca3658aa5ecfc",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Moondrop Starfield ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-1dc33bd0d34f52fbe6225845",
+      "candidate_id": "github-a51a2f598ac8fbdd1dc3ebef",
       "content_sha": "28623fc91f7e36c0558cf7e215c0f8d604aad3df",
       "creator": null,
       "creator_is_explicit": false,
@@ -571,10 +415,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Philips SHP9500 ParametricEQ.txt:28623fc91f7e36c0558cf7e215c0f8d604aad3df",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Philips SHP9500 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Philips SHP9500 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-3685d84e95d398c83a755827",
+      "candidate_id": "github-63406605d8163da56b129720",
       "content_sha": "a82af9d7550062cc80375bc2d619ff55d2425fdb",
       "creator": null,
       "creator_is_explicit": false,
@@ -597,10 +441,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Samsung Galaxy Buds2 Pro ParametricEQ.txt:a82af9d7550062cc80375bc2d619ff55d2425fdb",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Samsung Galaxy Buds2 Pro ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Samsung Galaxy Buds2 Pro ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-bc01a3e4f0a583f068be30e5",
+      "candidate_id": "github-f7574b3b5f11791eab3c43a1",
       "content_sha": "6eb69240569284594413ee25613d287a0038fe7b",
       "creator": null,
       "creator_is_explicit": false,
@@ -623,10 +467,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser HD 560S ParametricEQ.txt:6eb69240569284594413ee25613d287a0038fe7b",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser HD 560S ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sennheiser HD 560S ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-89fafa42e1857b4e4682eb72",
+      "candidate_id": "github-ed09b96daee92190f82cf902",
       "content_sha": "2e7e893de1e2ddb09dba5f35638e0f7a1e01eda6",
       "creator": null,
       "creator_is_explicit": false,
@@ -649,10 +493,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser HD 600 ParametricEQ.txt:2e7e893de1e2ddb09dba5f35638e0f7a1e01eda6",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser HD 600 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sennheiser HD 600 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-9ddcd9b8549f5b73127d5924",
+      "candidate_id": "github-2266493c835a2a880b04ea8c",
       "content_sha": "a4587fc26ef207c5140f6217ce4ae50d8df00503",
       "creator": null,
       "creator_is_explicit": false,
@@ -675,36 +519,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser HD 650 ParametricEQ.txt:a4587fc26ef207c5140f6217ce4ae50d8df00503",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser HD 650 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sennheiser HD 650 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-5148787ea9d9c0ed83bb6b89",
-      "content_sha": "a4587fc26ef207c5140f6217ce4ae50d8df00503",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Sennheiser HD 6XX ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser HD 6XX ParametricEQ.txt:a4587fc26ef207c5140f6217ce4ae50d8df00503",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser HD 6XX ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-27bf65849048565bb5bf3aae",
+      "candidate_id": "github-be3e93d35164562eac90edd8",
       "content_sha": "b3cd5baf608d4c765e48551976173569d4250b85",
       "creator": null,
       "creator_is_explicit": false,
@@ -727,10 +545,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser HD 800 S ParametricEQ.txt:b3cd5baf608d4c765e48551976173569d4250b85",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser HD 800 S ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sennheiser HD 800 S ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-6c3a19cd614cb9505f064d5c",
+      "candidate_id": "github-11f5f1c713d5a0b4bb859ee6",
       "content_sha": "3c476eaf9c2149e301e31896d23538fd6d6be5c0",
       "creator": null,
       "creator_is_explicit": false,
@@ -753,10 +571,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser IE 200 ParametricEQ.txt:3c476eaf9c2149e301e31896d23538fd6d6be5c0",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser IE 200 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sennheiser IE 200 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-029704e9d34df2a22929ff79",
+      "candidate_id": "github-0d4779819e095ecc8bd4319f",
       "content_sha": "1a9da2db43050ce345c04084ea8990ceafa54eb5",
       "creator": null,
       "creator_is_explicit": false,
@@ -779,36 +597,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser IE 600 ParametricEQ.txt:1a9da2db43050ce345c04084ea8990ceafa54eb5",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser IE 600 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sennheiser IE 600 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-88734163938d398ad951d0c5",
-      "content_sha": "6ad7eecae95074865d6383ee559a8eac11a64c36",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Sennheiser IE 900 ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sennheiser IE 900 ParametricEQ.txt:6ad7eecae95074865d6383ee559a8eac11a64c36",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sennheiser IE 900 ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-c937e5fc37e18f0eef0b4446",
+      "candidate_id": "github-f26ec65794b1ee19c6e01a39",
       "content_sha": "7896582bc61b5a6bbeaeda15c7876d9b7e4fcea4",
       "creator": null,
       "creator_is_explicit": false,
@@ -831,36 +623,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Shure SE215 ParametricEQ.txt:7896582bc61b5a6bbeaeda15c7876d9b7e4fcea4",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Shure SE215 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Shure SE215 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-ec7b221f7edb99273a9692bb",
-      "content_sha": "9a624df2b439341b3696b0d3047b555cd00becf8",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Shure SE535 ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Shure SE535 ParametricEQ.txt:9a624df2b439341b3696b0d3047b555cd00becf8",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Shure SE535 ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-e7e8a02562ff0ba57bee5cf6",
+      "candidate_id": "github-5b8b0112b502d16b23d595e6",
       "content_sha": "cb997d2c113fca50ea609c85187489fc8147356f",
       "creator": null,
       "creator_is_explicit": false,
@@ -883,88 +649,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Simgot Audio EW200 ParametricEQ.txt:cb997d2c113fca50ea609c85187489fc8147356f",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Simgot Audio EW200 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Simgot Audio EW200 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-1fa6f74aa4d54abf9713f4bb",
-      "content_sha": "66603270b02d3488daf3eb47217f803595d3a6b7",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Sony MDR-7506 ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sony MDR-7506 ParametricEQ.txt:66603270b02d3488daf3eb47217f803595d3a6b7",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sony MDR-7506 ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-a543be662119ca71f4216af0",
-      "content_sha": "160e0077d1226d5c55750a2e0c05e69f49fdc22e",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Sony WF-1000XM4 ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sony WF-1000XM4 ParametricEQ.txt:160e0077d1226d5c55750a2e0c05e69f49fdc22e",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sony WF-1000XM4 ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-abf98333543f85d9ef4fbb8a",
-      "content_sha": "81d9ceef7b26696efb3539d573b78da053df5bef",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Sony WF-1000XM5 ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sony WF-1000XM5 ParametricEQ.txt:81d9ceef7b26696efb3539d573b78da053df5bef",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sony WF-1000XM5 ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-0a803574a7999672116eaf13",
+      "candidate_id": "github-4dafea24d6f19e03bd4bf715",
       "content_sha": "83a40384b0ff9803b34a52be8d66f22d79d3d0a6",
       "creator": null,
       "creator_is_explicit": false,
@@ -987,10 +675,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sony WH-1000XM4 ParametricEQ.txt:83a40384b0ff9803b34a52be8d66f22d79d3d0a6",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sony WH-1000XM4 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sony WH-1000XM4 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-a6a81bf3472ca8d629ef1852",
+      "candidate_id": "github-357933a5a90ab45a0f1703d6",
       "content_sha": "c34685f474f5a4d8e55a1a4d07005f1a7d5f2fce",
       "creator": null,
       "creator_is_explicit": false,
@@ -1013,62 +701,10 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Sony WH-1000XM5 ParametricEQ.txt:c34685f474f5a4d8e55a1a4d07005f1a7d5f2fce",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Sony WH-1000XM5 ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Sony WH-1000XM5 ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-5bfa7a4979e350190c48cb92",
-      "content_sha": "0ad52565426bcc68ee9291a2928e6422494a66df",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/TANGZU Wan'er S.G ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/TANGZU Wan'er S.G ParametricEQ.txt:0ad52565426bcc68ee9291a2928e6422494a66df",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/TANGZU Wan'er S.G ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-c71b0728c022f8cf2e318e41",
-      "content_sha": "abf8c6d31514ad545587f73b617c0b9de4eb8ff5",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "assets/eq/Tin HiFi T2 ParametricEQ.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "SchulzCode/Y2Reborn",
-      "source_account": "SchulzCode",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Tin HiFi T2 ParametricEQ.txt:abf8c6d31514ad545587f73b617c0b9de4eb8ff5",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Tin HiFi T2 ParametricEQ.txt"
-    },
-    {
-      "candidate_id": "github-31d6fc7178d19898776416f4",
+      "candidate_id": "github-eda6324f381f719289d0d247",
       "content_sha": "ee9bd4344161cf97b0d27c6701d4d6fc2222d397",
       "creator": null,
       "creator_is_explicit": false,
@@ -1091,7 +727,7 @@
       "source_record_id": "SchulzCode/Y2Reborn:assets/eq/Truthear Hexa ParametricEQ.txt:ee9bd4344161cf97b0d27c6701d4d6fc2222d397",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/SchulzCode/Y2Reborn/blob/7799be70459a3b988e133740b956ab6f1b6c80cc/assets/eq/Truthear Hexa ParametricEQ.txt"
+      "url": "https://github.com/SchulzCode/Y2Reborn/blob/0de643c0e5c4c218f8b06674ff13dc0a4f858037/assets/eq/Truthear Hexa ParametricEQ.txt"
     },
     {
       "candidate_id": "github-5ed06fb523c9b10aa6327302",
@@ -1120,6 +756,214 @@
       "url": "https://github.com/Wei1234c/DRC/blob/ded8cd0d2cfa2feadd94fb98e5acd1739b006a7e/notebooks/results/JamBox ParametricEQ.txt"
     },
     {
+      "candidate_id": "github-bfcba12aeb010dca8c023310",
+      "content_sha": "310fd1e2048c875ecb4daccf59844ea0e3907d7f",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "CCA FLA Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:CCA FLA Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt:310fd1e2048c875ecb4daccf59844ea0e3907d7f",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/CCA FLA Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-731181808ab3d04563bde12f",
+      "content_sha": "3cac47c2536371cf2040b40bfd0057d6bcc7f34a",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "CCA FLA Target/KZ_AST_L/KZ_AST_L ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:CCA FLA Target/KZ_AST_L/KZ_AST_L ParametricEQ.txt:3cac47c2536371cf2040b40bfd0057d6bcc7f34a",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/CCA FLA Target/KZ_AST_L/KZ_AST_L ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-4af3726a26d7ec85ed7bf9b7",
+      "content_sha": "53e8dc499bbb0604bee61a5a86a2b80961b48472",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "CCA FLA Target/KZ_ESX_R/KZ_ESX_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:CCA FLA Target/KZ_ESX_R/KZ_ESX_R ParametricEQ.txt:53e8dc499bbb0604bee61a5a86a2b80961b48472",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/CCA FLA Target/KZ_ESX_R/KZ_ESX_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-d00139c211850d10c6a345ec",
+      "content_sha": "d22a761bd90b72eb9f847f5793ded2ba338f115a",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "ISN H40 Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:ISN H40 Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt:d22a761bd90b72eb9f847f5793ded2ba338f115a",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/ISN H40 Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-2e8cdfcb9a2aee193c99d334",
+      "content_sha": "d6c4b28022d7a6a06328a34ced7bbacac03c97e8",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "ISN H40 Target/KZ_AST_L/KZ_AST_L ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:ISN H40 Target/KZ_AST_L/KZ_AST_L ParametricEQ.txt:d6c4b28022d7a6a06328a34ced7bbacac03c97e8",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/ISN H40 Target/KZ_AST_L/KZ_AST_L ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-9e8218b9243f021b08cabd22",
+      "content_sha": "f1f198961344e1137d8f23b42385fc1f29a02bd4",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/CCA_CRA_R/CCA_CRA_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/CCA_CRA_R/CCA_CRA_R ParametricEQ.txt:f1f198961344e1137d8f23b42385fc1f29a02bd4",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/CCA_CRA_R/CCA_CRA_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-6b041a5359a3ba8ea65792ce",
+      "content_sha": "31a5e11a8b5a93214fcafa2f52c36834456b4d91",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/CCA_CXS_R/CCA_CXS_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/CCA_CXS_R/CCA_CXS_R ParametricEQ.txt:31a5e11a8b5a93214fcafa2f52c36834456b4d91",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/CCA_CXS_R/CCA_CXS_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-300917c0e17688a0ebcd8cd6",
+      "content_sha": "8f65d374c25864ad3a071c3f600df1951aa59588",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt:8f65d374c25864ad3a071c3f600df1951aa59588",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/EPZ_Q1_R/EPZ_Q1_R ParametricEQ.txt"
+    },
+    {
       "candidate_id": "github-b2e8bcd6efb436ed28d2ff39",
       "content_sha": "81f36a89dd956b9f6e92f9d397962356c987e54d",
       "creator": null,
@@ -1144,6 +988,162 @@
       "source_updated_at": null,
       "status": "new_candidate",
       "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/KZ_AST_L/KZ_AST_L ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-1d30ae1312cb407bc0eef6af",
+      "content_sha": "6b147d5711e9ed63b7a693dc0524179c978dc509",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/KZ_DQ6S_R/KZ_DQ6S_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/KZ_DQ6S_R/KZ_DQ6S_R ParametricEQ.txt:6b147d5711e9ed63b7a693dc0524179c978dc509",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/KZ_DQ6S_R/KZ_DQ6S_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-8061b2d62d00bd2a7426aee1",
+      "content_sha": "bbd0a5ebdc25bb9d32927ef54de3baddb62fcdbc",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/KZ_ESX_R/KZ_ESX_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/KZ_ESX_R/KZ_ESX_R ParametricEQ.txt:bbd0a5ebdc25bb9d32927ef54de3baddb62fcdbc",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/KZ_ESX_R/KZ_ESX_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-7fb8ec2507cf39069e0c8c80",
+      "content_sha": "05d04fcefdf78b81d91ebfbbe5526fdedf673740",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/QCY_T18_L/QCY_T18_L ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/QCY_T18_L/QCY_T18_L ParametricEQ.txt:05d04fcefdf78b81d91ebfbbe5526fdedf673740",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/QCY_T18_L/QCY_T18_L ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-a9d08d89bf9bc15734056dcb",
+      "content_sha": "8965d223d96d1b0d1011e59518facfb8aa0c6d3b",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/QKZ_ZXD_R/QKZ_ZXD_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/QKZ_ZXD_R/QKZ_ZXD_R ParametricEQ.txt:8965d223d96d1b0d1011e59518facfb8aa0c6d3b",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/QKZ_ZXD_R/QKZ_ZXD_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-0d78bc3e52b5cfb8b417794a",
+      "content_sha": "97f0ed3a0c78783964761e04296622181fa74ce5",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/TRN_MT3_R/TRN_MT3_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/TRN_MT3_R/TRN_MT3_R ParametricEQ.txt:97f0ed3a0c78783964761e04296622181fa74ce5",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/TRN_MT3_R/TRN_MT3_R ParametricEQ.txt"
+    },
+    {
+      "candidate_id": "github-855c2fdeb777626f8e4f7356",
+      "content_sha": "84284eb8d642e4a01ad4ac3a561e5c811171cf1e",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "Timmy Target/TRN_V80_R/TRN_V80_R ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "harpo/autoeq",
+      "source_account": "harpo",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "harpo/autoeq:Timmy Target/TRN_V80_R/TRN_V80_R ParametricEQ.txt:84284eb8d642e4a01ad4ac3a561e5c811171cf1e",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/harpo/autoeq/blob/d1c5613c5f51046d8463b1e11f2871d6befa0a05/Timmy Target/TRN_V80_R/TRN_V80_R ParametricEQ.txt"
     },
     {
       "candidate_id": "github-b35335a13e8b107984168836",
