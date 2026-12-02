@@ -39,11 +39,11 @@
     },
     {
       "consecutive_failures": 0,
-      "cursor": "467105af7b74765a0d82f73452716e198e292f841d2315ed7f580e26340922e5",
-      "last_attempt_at": "2026-12-01T01:47:51Z",
-      "last_content_fingerprint": "e98050f1e98839fdcc4662c75fac4375a43e86058fc813b8a0a017d8f0ecc1d1",
+      "cursor": "77c56979794769886b396fc793cabf10aaa7e4042f0c04bc95c86b963f3981f9",
+      "last_attempt_at": "2026-12-02T10:41:54Z",
+      "last_content_fingerprint": "5b10df9be283e831bb6b05ec9d37d911e81c7727a00877eb738485c31b913cf6",
       "last_error": null,
-      "last_successful_scan_at": "2026-12-01T01:47:51Z",
+      "last_successful_scan_at": "2026-12-02T10:41:54Z",
       "last_terms_review_at": "2026-08-29T19:35:00Z",
       "lifecycle": "active",
       "parser_version": "4",
@@ -182,5 +182,5 @@
       "source_id": "topping-community"
     }
   ],
-  "updated_at": "2026-12-02T09:08:37Z"
+  "updated_at": "2026-12-02T10:41:54Z"
 }
