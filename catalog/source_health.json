@@ -3,11 +3,11 @@
   "sources": [
     {
       "consecutive_failures": 0,
-      "cursor": "2b2117f20f3e3a5a4a5ba912b42d29916bb39a5e9b38aebeb0a4674f1d9fcbb8",
-      "last_attempt_at": "2026-11-26T21:53:23Z",
-      "last_content_fingerprint": "56f7674e1912213d5d533bb3f160015110fbbc7111fb861ae54fe2197956406c",
+      "cursor": "b73cb5974f3b98b621c288e5d088d342735a01771498890159aa898fe29b1b7b",
+      "last_attempt_at": "2026-12-04T21:09:38Z",
+      "last_content_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "last_error": null,
-      "last_successful_scan_at": "2026-11-26T21:53:23Z",
+      "last_successful_scan_at": "2026-12-04T21:09:38Z",
       "last_terms_review_at": "2026-08-29T19:35:00Z",
       "lifecycle": "active",
       "parser_version": "4",
@@ -182,5 +182,5 @@
       "source_id": "topping-community"
     }
   ],
-  "updated_at": "2026-12-04T20:41:04Z"
+  "updated_at": "2026-12-04T21:09:38Z"
 }
