@@ -51,11 +51,11 @@
     },
     {
       "consecutive_failures": 0,
-      "cursor": "23428118ccb6104d145d896e33f746d3fb87dd73834edf4bcf7dff7792eeee46",
-      "last_attempt_at": "2026-12-02T11:16:27Z",
+      "cursor": "14161c7d9ba61f1c940a2bbe52042603bc4057bf1a4a49d815b7967f0cfffc9e",
+      "last_attempt_at": "2026-12-10T03:34:41Z",
       "last_content_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "last_error": null,
-      "last_successful_scan_at": "2026-12-02T11:16:27Z",
+      "last_successful_scan_at": "2026-12-10T03:34:41Z",
       "last_terms_review_at": "2026-08-29T19:35:00Z",
       "lifecycle": "active",
       "parser_version": "3",
@@ -160,10 +160,10 @@
     {
       "consecutive_failures": 0,
       "cursor": "25054f2cdd47b54f9623a501f76bca44d81e3ceac6f97f87de7cc5a902297c49",
-      "last_attempt_at": "2026-12-02T11:16:28Z",
+      "last_attempt_at": "2026-12-10T03:34:42Z",
       "last_content_fingerprint": "25054f2cdd47b54f9623a501f76bca44d81e3ceac6f97f87de7cc5a902297c49",
       "last_error": null,
-      "last_successful_scan_at": "2026-12-02T11:16:28Z",
+      "last_successful_scan_at": "2026-12-10T03:34:42Z",
       "last_terms_review_at": "2026-09-06T23:18:42Z",
       "lifecycle": "active",
       "parser_version": "4",
@@ -182,5 +182,5 @@
       "source_id": "topping-community"
     }
   ],
-  "updated_at": "2026-12-10T02:51:31Z"
+  "updated_at": "2026-12-10T03:34:42Z"
 }
