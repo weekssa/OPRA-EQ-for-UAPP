@@ -2,11 +2,11 @@
   "schema_version": 1,
   "sources": [
     {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "cursor": "b73cb5974f3b98b621c288e5d088d342735a01771498890159aa898fe29b1b7b",
-      "last_attempt_at": "2026-12-04T21:09:38Z",
+      "last_attempt_at": "2026-12-12T06:06:31Z",
       "last_content_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "last_error": null,
+      "last_error": "public XenForo feed/thread retrieval was not usable",
       "last_successful_scan_at": "2026-12-04T21:09:38Z",
       "last_terms_review_at": "2026-08-29T19:35:00Z",
       "lifecycle": "active",
@@ -181,5 +181,6 @@
       "parser_version": "5",
       "source_id": "topping-community"
     }
-  ]
+  ],
+  "updated_at": "2026-12-12T06:06:32Z"
 }
