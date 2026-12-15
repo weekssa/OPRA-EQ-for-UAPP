@@ -80,6 +80,32 @@
       "url": "https://github.com/AlbertH0ng/headphones-eq-match/blob/3707e05b453049ac53091043f41aba3fe6e403ac/results/KZ ESX (Harpo) ParametricEQ.txt"
     },
     {
+      "candidate_id": "github-126f18c2a21ee2dd7241d960",
+      "content_sha": "9be33f55ef5bfd6c35cfaa5730b41d9c8d99c507",
+      "creator": null,
+      "creator_is_explicit": false,
+      "license_review_required": false,
+      "path": "results/KZ PR2 (Harpo) ParametricEQ.txt",
+      "platform": "github_code",
+      "publication_eligible": false,
+      "qualification_required": [
+        "source_provenance",
+        "headphone_identity",
+        "structured_eq_parse",
+        "canonical_dedupe"
+      ],
+      "raw_url": null,
+      "redistribution": "structured-data-only",
+      "repository": "AlbertH0ng/headphones-eq-match",
+      "source_account": "AlbertH0ng",
+      "source_id": "github-community",
+      "source_kind": "community_repository",
+      "source_record_id": "AlbertH0ng/headphones-eq-match:results/KZ PR2 (Harpo) ParametricEQ.txt:9be33f55ef5bfd6c35cfaa5730b41d9c8d99c507",
+      "source_updated_at": null,
+      "status": "new_candidate",
+      "url": "https://github.com/AlbertH0ng/headphones-eq-match/blob/3707e05b453049ac53091043f41aba3fe6e403ac/results/KZ PR2 (Harpo) ParametricEQ.txt"
+    },
+    {
       "candidate_id": "github-c2932e2c5bdb6757669fbb12",
       "content_sha": "34dc40bb6f91015d6578f3630709cdb1b8e93422",
       "creator": null,
@@ -184,7 +210,7 @@
       "url": "https://github.com/Wei1234c/DRC/blob/ded8cd0d2cfa2feadd94fb98e5acd1739b006a7e/notebooks/results/JamBox ParametricEQ.txt"
     },
     {
-      "candidate_id": "github-bcebc8e55a874dc5f3c98c63",
+      "candidate_id": "github-70ca1517f78b3d54cdea98a7",
       "content_sha": "bd26933dc7aa5ecfba6a444e8221bc0a14f18a35",
       "creator": null,
       "creator_is_explicit": false,
@@ -207,7 +233,7 @@
       "source_record_id": "ern775/nixon:system/modules/equalizers/Q10_ParametricEQ.txt:bd26933dc7aa5ecfba6a444e8221bc0a14f18a35",
       "source_updated_at": null,
       "status": "new_candidate",
-      "url": "https://github.com/ern775/nixon/blob/a0bd5a30097c0d03d86118384f08a8a1869ffcd8/system/modules/equalizers/Q10_ParametricEQ.txt"
+      "url": "https://github.com/ern775/nixon/blob/fbb9a36b0567bf85efa738c2f8b30f1e98b313bd/system/modules/equalizers/Q10_ParametricEQ.txt"
     },
     {
       "candidate_id": "github-bfcba12aeb010dca8c023310",
@@ -1196,32 +1222,6 @@
       "source_updated_at": null,
       "status": "new_candidate",
       "url": "https://github.com/pierreaubert/AUpresetConverter/blob/54d55f607b9e23eb3b266e0f98202a7ccd90b626/examples_rews/Sennheiser HD 650 ParametricEq.txt"
-    },
-    {
-      "candidate_id": "github-77844cf1ef2869660d9afa36",
-      "content_sha": "d9287e038fb824a9eb784006ca16772fa3fcb046",
-      "creator": null,
-      "creator_is_explicit": false,
-      "license_review_required": false,
-      "path": "AirwaveTests/Fixtures/CCA CRA ParametricEq.txt",
-      "platform": "github_code",
-      "publication_eligible": false,
-      "qualification_required": [
-        "source_provenance",
-        "headphone_identity",
-        "structured_eq_parse",
-        "canonical_dedupe"
-      ],
-      "raw_url": null,
-      "redistribution": "structured-data-only",
-      "repository": "sallliisa/Airwave",
-      "source_account": "sallliisa",
-      "source_id": "github-community",
-      "source_kind": "community_repository",
-      "source_record_id": "sallliisa/Airwave:AirwaveTests/Fixtures/CCA CRA ParametricEq.txt:d9287e038fb824a9eb784006ca16772fa3fcb046",
-      "source_updated_at": null,
-      "status": "new_candidate",
-      "url": "https://github.com/sallliisa/Airwave/blob/51bd1252612bbf2df0f276fba7cbcab28cb28eff/AirwaveTests/Fixtures/CCA CRA ParametricEq.txt"
     },
     {
       "candidate_id": "github-02577b81230338886d28c17f",
