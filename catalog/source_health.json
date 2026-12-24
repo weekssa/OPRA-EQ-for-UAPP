@@ -2,9 +2,9 @@
   "schema_version": 1,
   "sources": [
     {
-      "consecutive_failures": 13,
+      "consecutive_failures": 14,
       "cursor": "b73cb5974f3b98b621c288e5d088d342735a01771498890159aa898fe29b1b7b",
-      "last_attempt_at": "2026-12-23T19:16:10Z",
+      "last_attempt_at": "2026-12-24T19:12:55Z",
       "last_content_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "last_error": "public XenForo feed/thread retrieval was not usable",
       "last_successful_scan_at": "2026-12-04T21:09:38Z",
@@ -51,11 +51,11 @@
     },
     {
       "consecutive_failures": 0,
-      "cursor": "78eb21fc230732aff3a11b5983fc190a4561a54fcf2342e6f843791a3cde58bb",
-      "last_attempt_at": "2026-12-17T18:01:42Z",
+      "cursor": "579a09d68d8a583d6d1a1b8aa4a09083c9c7b91a8d6153b8e835c9ef92fed9de",
+      "last_attempt_at": "2026-12-24T19:12:54Z",
       "last_content_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "last_error": null,
-      "last_successful_scan_at": "2026-12-17T18:01:42Z",
+      "last_successful_scan_at": "2026-12-24T19:12:54Z",
       "last_terms_review_at": "2026-08-29T19:35:00Z",
       "lifecycle": "active",
       "parser_version": "3",
@@ -160,10 +160,10 @@
     {
       "consecutive_failures": 0,
       "cursor": "25054f2cdd47b54f9623a501f76bca44d81e3ceac6f97f87de7cc5a902297c49",
-      "last_attempt_at": "2026-12-17T18:01:44Z",
+      "last_attempt_at": "2026-12-24T19:12:56Z",
       "last_content_fingerprint": "25054f2cdd47b54f9623a501f76bca44d81e3ceac6f97f87de7cc5a902297c49",
       "last_error": null,
-      "last_successful_scan_at": "2026-12-17T18:01:44Z",
+      "last_successful_scan_at": "2026-12-24T19:12:56Z",
       "last_terms_review_at": "2026-09-06T23:18:42Z",
       "lifecycle": "active",
       "parser_version": "4",
@@ -182,5 +182,5 @@
       "source_id": "topping-community"
     }
   ],
-  "updated_at": "2026-12-24T17:50:02Z"
+  "updated_at": "2026-12-24T19:12:56Z"
 }
