@@ -40,10 +40,10 @@
     {
       "consecutive_failures": 0,
       "cursor": "72b222a29415883d4961c8de71f281d08b1cde1ed35ec5e1080f0085deca799a",
-      "last_attempt_at": "2026-12-31T19:45:23Z",
-      "last_content_fingerprint": "3edc3f75b5f07a314fdd3b8956181b472de860f5535b12f9d63d5db8620e7d46",
+      "last_attempt_at": "2027-01-02T18:11:48Z",
+      "last_content_fingerprint": "fbdf2531016599ea13aafa7e67f923d3ba58c9f2a9fecd02efa093e926a531fb",
       "last_error": null,
-      "last_successful_scan_at": "2026-12-31T19:45:23Z",
+      "last_successful_scan_at": "2027-01-02T18:11:48Z",
       "last_terms_review_at": "2026-08-29T19:35:00Z",
       "lifecycle": "active",
       "parser_version": "4",
@@ -181,5 +181,6 @@
       "parser_version": "5",
       "source_id": "topping-community"
     }
-  ]
+  ],
+  "updated_at": "2027-01-02T18:11:49Z"
 }
